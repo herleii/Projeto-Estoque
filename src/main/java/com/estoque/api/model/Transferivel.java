@@ -1,4 +1,4 @@
-package com.estoque.model;
+package com.estoque.api.model;
 
 public interface Transferivel {
     boolean transferir(Deposito destino);
